@@ -30,7 +30,7 @@
     "@xchainjs/xchain-thorchain": "^0.14.0",
     "@xchainjs/xchain-util": "^0.2.7",
     "assert": "^2.0.0",
-    "axios": "^0.21.1",
+    "axios": "^0.36.0",
     "bchaddrjs": "^0.5.2",
     "bitcoinjs-lib": "^5.2.0",
     "buffer": "^6.0.3",
